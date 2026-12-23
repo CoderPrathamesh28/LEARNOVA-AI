@@ -1,0 +1,36 @@
+{
+  "id": "b7a760cb-65c3-43ea-b79c-48b2ca0bf98b",
+  "agent_id": "88ad327e-47eb-4335-9ed1-a3ecf54d993c",
+  "name": "Help me track my academic progress and identify topics that need revision.",
+  "conversation_context": "You want to track your academic progress and identify topics that need revision.",
+  "eval_version": "V2",
+  "created_on": "2026-12-23T09:56:20.149782Z",
+  "created_by": "IBMid-692002D9I3",
+  "updated_at": "2026-12-23T09:56:30.335907Z",
+  "updated_by": "coderprathamesh28@gmail.com",
+  "response_summary": "The assistant is offering to help the user set up an academic progress tracking system and asking them to share details about their studies and current status.",
+  "response_summary_enabled": true,
+  "details": {
+    "agent": "recorded_agent",
+    "goals": {
+      "summarize": []
+    },
+    "story": "You want to track your academic progress and identify topics that need revision.",
+    "dataset_name": "7cf7a46b-2178-4f13-9640-d3382242dd45",
+    "goal_details": [
+      {
+        "args": null,
+        "name": "summarize",
+        "type": "text",
+        "summary": "The assistant is offering to help the user set up an academic progress tracking system and asking them to share details about their studies and current status.",
+        "keywords": [],
+        "response": "# 📊 Academic Progress Tracking\n\nGreat initiative! Tracking your progress is one of the **best habits for exam success**. Let me help you set this up properly.\n\n---\n\n## ⚠️ Quick Transparency Note\n> I **don't have an automatic tracking system** connected right now — I can't save your data between sessions. But I can help you **build a tracking system** and work through it **together in this conversation**!\n\n---\n\n## 🚀 Let's Get Started — Tell Me About Your Studies\n\nPlease share the following details:\n\n### 1️⃣ Basic Info\n- 📚 **What subjects/courses** are you currently studying?\n- 🎯 **What is your goal?** *(Upcoming exam, semester prep, competitive exam, etc.)*\n- 📅 **Any deadlines or exam dates?**\n\n### 2️⃣ Your Current Status\nFor each subject, roughly tell me:\n\n| Topic | Status | Confidence |\n|-------|--------|------------|\n| Example: Arrays | ✅ Done | 🟡 Medium |\n| Example: SQL Joins | ❌ Not started | ⚪ None |\n| Example: Thermodynamics | 🔄 In Progress | 🔴 Low |\n\n---\n\n## 🛠️ What I Can Do For You Right Now\n\n✅ **Create a topic checklist** for your subjects\n✅ **Identify weak areas** based on your self-assessment\n✅ **Prioritize revision topics** by importance & difficulty\n✅ **Build a revision schedule** around your deadlines\n✅ **Generate practice questions** to test weak topics\n✅ **Suggest a simple tracking method** you can maintain yourself\n\n---\n\n## 💡 Pro Tip — Simple Self-Tracking Method\n\nYou can use this **3-color system** yourself:\n- 🔴 **Red** → Not studied / Very weak\n- 🟡 **Yellow** → Studied but not confident\n- 🟢 **Green** → Confident / Ready for exam\n\n---\n\n**👉 Share your subjects and current status, and I'll immediately create a personalized revision plan for you!**",
+        "tool_name": null,
+        "identifier": null,
+        "arg_matching": {}
+      }
+    ],
+    "starting_sentence": "Help me track my academic progress and identify topics that need revision.",
+    "response_summary_version": "v2"
+  }
+}
